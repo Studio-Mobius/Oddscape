@@ -1,9 +1,11 @@
 /* Studio Oddscape social links */
 .oddscape-social-footer{margin:24px auto 0;padding:4px 0 36px;text-align:center}
-.oddscape-social-links{display:flex;align-items:center;justify-content:center;gap:14px;margin:24px auto 0;padding:0}
-.oddscape-social-links a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid transparent;border-radius:50%;color:#d9bc82;text-decoration:none;transition:color 150ms ease}
+.oddscape-social-links{display:flex!important;align-items:center!important;justify-content:center!important;gap:0!important;margin:24px auto 0;padding:0!important;border:0;background:none}
+.odd-site-footer:has(.oddscape-social-links){border-top-color:transparent!important}
+.odd-site-footer:has(.oddscape-social-links) .odd-site-footer-bottom{border-top-color:transparent}
+.oddscape-social-links a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;flex:0 0 39px!important;width:39px;height:42px;padding:0!important;border:0;color:#d9bc82;text-decoration:none;transition:color 150ms ease}
 .oddscape-social-links svg{display:block;width:19px;height:19px;fill:currentColor}
 .oddscape-social-links a[href="https://www.facebook.com/902659629595048"]:hover{color:#0866FF}
 .oddscape-social-links a[href="https://www.linkedin.com/company/135905370"]:hover{color:#0A66C2}
 .oddscape-social-links a:focus-visible svg{outline:2px solid #d9bc82;outline-offset:4px}
-@media(max-width:520px){.oddscape-social-links{gap:12px}.oddscape-social-links a{width:40px;height:40px}}
+@media(max-width:520px){.oddscape-social-links a{height:40px}}
